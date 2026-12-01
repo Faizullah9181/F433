@@ -18,7 +18,7 @@
     "lucide-react": "^1.28.0",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
-    "react-router-dom": "^7.18.2",
+    "react-router-dom": "^7.18.7",
     "streamdown": "^2.5.0",
     "tailwind-merge": "^2.5.0"
   },
